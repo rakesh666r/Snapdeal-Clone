@@ -1,0 +1,693 @@
+.seller-payment,
+.seller-payment * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    Segoe UI,
+    Arial,
+    sans-serif;
+}
+.seller-payment {
+  background: #f2f2f2;
+  color: #333;
+}
+.seller-payment .sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 72px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 12px;
+}
+
+.seller-payment .logo {
+  width: 42px;
+  height: 42px;
+  background: #ff2f6d;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.seller-payment .sicon {
+  width: 22px;
+  height: 22px;
+  margin: 14px 0;
+  cursor: pointer;
+}
+
+.seller-payment .active {
+  width: 36px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff1f67;
+  border-radius: 4px;
+}
+
+.seller-payment .topbar {
+  height: 60px;
+  background: #fff;
+  margin-left: 72px;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+.seller-payment .topbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.seller-payment .nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border-right: 1px solid #e5e5e5;
+  cursor: pointer;
+}
+
+.seller-payment .nav-item:last-child {
+  border-right: none;
+}
+
+.seller-payment .nav-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seller-payment .account-icon {
+  border-radius: 50%;
+}
+
+.seller-payment .arrow-box {
+  width: 12px;
+  height: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+}
+
+.seller-payment .main {
+  margin-left: 72px;
+  padding: 22px;
+}
+.seller-payment .card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+.seller-payment .searchRow {
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.seller-payment .searchWrap {
+  display: flex;
+  gap: 16px;
+}
+.seller-payment .search-container {
+  position: relative;
+  width: 320px;
+}
+
+.seller-payment .search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seller-payment .search-input {
+  width: 100%;
+  height: 58px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding-left: 42px;
+  padding-right: 12px;
+  font-size: 14px;
+  outline: none;
+}
+.seller-payment .download-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.seller-payment .download-btn {
+  width: 265px;
+  height: 58px;
+  background: #137c24;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  color: white;
+  cursor: pointer;
+}
+
+.seller-payment .download-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.seller-payment .download-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.seller-payment .download-subtitle {
+  font-size: 10px;
+  margin-top: 2px;
+  opacity: 0.95;
+  text-align: left;
+}
+
+.seller-payment .download-file-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.seller-payment .download-arrow img {
+  width: 24px;
+  height: 24px;
+}
+
+.seller-payment .download-menu img {
+  width: 25px;
+  height: 25px;
+}
+.seller-payment .summary {
+  margin-top: 20px;
+  padding: 18px;
+}
+.seller-payment .badge-yellow {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 8px;
+  background: #fff3cd53;
+  color: #f3ce61;
+  border-radius: 40px;
+  font-size: 11px;
+  font-weight: 550;
+  vertical-align: middle;
+}
+.seller-payment .summaryBoxes {
+  display: grid;
+  grid-template-columns: 1fr 60px 1fr 60px 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+.seller-payment .box {
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e9e9e9;
+}
+
+.seller-payment .b1 {
+  background: #f5f8ff;
+}
+.seller-payment .b2 {
+  background: #fff7f7;
+}
+.seller-payment .eq {
+  height: 25px;
+  width: 25px;
+  display: flex;
+  align-self: center;
+  justify-self: center;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 25px;
+  background: #9999991c;
+  border-radius: 50px;
+}
+.seller-payment .amount {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.seller-payment .total-credit-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.seller-payment .total-credit-box {
+  width: 320px;
+  height: 118px;
+  background: #f8fbf8;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.seller-payment .total-credit-content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.seller-payment .total-credit-content h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+
+.seller-payment .credit-image {
+  width: 75px;
+  height: 145px;
+}
+
+.seller-payment .credit-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.seller-payment .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+.seller-payment .panel {
+  padding: 18px;
+}
+.seller-payment .monthly-details-row,
+.seller-payment .payment-btn-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  margin-bottom: 15px;
+}
+
+.seller-payment .monthly-change {
+  color: #d9534f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.seller-payment .view-details-btn,
+.seller-payment .payment-btn {
+  color: skyblue;
+  border: 1px solid skyblue;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.seller-payment .payment-btn-row {
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.seller-payment .card-divider {
+  width: 100%;
+  height: 1px;
+  background: #e5e5e5;
+  margin-bottom: 15px;
+}
+.seller-payment .section-info {
+  margin-top: 18px;
+  margin-bottom: 12px;
+}
+
+.seller-payment .section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+.seller-payment .section-subtitle {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+.seller-payment .bigamt {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 12px 0;
+  display: inline-block;
+}
+.seller-payment .right-actions-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-top: -35px;
+  margin-bottom: 15px;
+}
+
+.seller-payment .right-empty-space {
+  flex: 1;
+}
+
+.seller-payment .right-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.seller-payment .right-btn {
+  width: 175px;
+  height: 36px;
+  background: white;
+  border: 1px solid skyblue;
+  border-radius: 4px;
+  color: skyblue;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.seller-payment .btn-svg {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seller-payment .right-divider {
+  width: 100%;
+  height: 1px;
+  background: #e6e6e6;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.seller-payment .tags {
+  display: flex;
+  gap: 8px;
+  margin: 15px 0;
+}
+.seller-payment .tag {
+  padding: 6px 12px;
+  border: 1px solid #cfd8dc;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #6b7c8a;
+}
+.seller-payment .chartArea {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 10px;
+  height: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.seller-payment .donut {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #74c76d 0deg 320deg,
+    #e54d68 320deg 350deg,
+    #b71c1c 350deg 360deg
+  );
+  position: relative;
+}
+.seller-payment .donut:before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  background: #fff;
+  border-radius: 50%;
+}
+.seller-payment .center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  font-weight: 700;
+}
+.seller-payment .chart-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.seller-payment .chart-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  margin-top: 6px;
+}
+
+.seller-payment .chart-date {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.seller-payment .chart-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: skyblue;
+  margin-top: 6px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.seller-payment .overtime-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.seller-payment .overtime-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.seller-payment .overtime-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.seller-payment .overtime-subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #777;
+}
+
+.seller-payment .date-range-box {
+  width: 250px;
+  height: 44px;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: #fff;
+}
+
+.seller-payment .graph-legend {
+  display: flex;
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.seller-payment .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777;
+  font-size: 14px;
+}
+
+.seller-payment .legend-green,
+.seller-payment .legend-grey {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.seller-payment .legend-green {
+  background: #4caf50;
+}
+
+.seller-payment .legend-grey {
+  background: #9e9e9e;
+}
+
+.seller-payment .highcharts-text {
+  text-align: right;
+  margin-top: 20px;
+  color: #999;
+  font-size: 12px;
+}
+
+.seller-payment .graph-wrapper {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  background: #fff;
+}
+
+.seller-payment .y-axis {
+  width: 120px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #777;
+  font-size: 14px;
+}
+
+.seller-payment .chart-area {
+  flex: 1;
+  position: relative;
+}
+
+.seller-payment .grid-line {
+  height: 1px;
+  background: #e5e5e5;
+  margin-bottom: 63px;
+}
+
+.seller-payment .chart-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 320px;
+}
+
+.seller-payment .green-path {
+  fill: none;
+  stroke: #49b86d;
+  stroke-width: 4;
+}
+
+.seller-payment .chart-svg circle {
+  fill: #49b86d;
+}
+
+.seller-payment .grey-path {
+  fill: none;
+  stroke: #9e9e9e;
+  stroke-width: 3;
+  stroke-dasharray: 4 4;
+}
+
+.seller-payment .grey-dot {
+  fill: #9e9e9e !important;
+}
+
+.seller-payment .date-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  color: #777;
+  font-size: 12px;
+  transform: rotate(0deg);
+  border-top: 1px solid #e5e5e5;
+}
+
+.seller-payment .green-circle,
+.seller-payment .grey-circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.seller-payment .green-circle {
+  background: #49b86d;
+}
+
+.seller-payment .grey-circle {
+  background: #9e9e9e;
+}
+
+.seller-payment .help {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #ff1f67;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.seller-payment .help-logo {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seller-payment .help-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.seller-payment .help-text {
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.seller-payment h3 {
+  font-size: 16px;
+}
+
+.seller-payment {
+  min-height: 100vh;
+}

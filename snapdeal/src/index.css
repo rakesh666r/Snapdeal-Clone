@@ -1,0 +1,5 @@
+/* Every page and component ships its own scoped CSS file,
+   so this file only needs the one global rule below. */
+body {
+  margin: 0;
+}

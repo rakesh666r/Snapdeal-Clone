@@ -1,0 +1,186 @@
+.admin-dashboard,
+.admin-dashboard * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.admin-dashboard {
+  background: #f5f6fa;
+}
+
+.admin-dashboard .sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #111827;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-dashboard .logo {
+  height: 80px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.admin-dashboard .nav-link {
+  display: flex;
+  gap: 12px;
+  padding: 15px 25px;
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.admin-dashboard .nav-link:hover {
+  background: #1f2937;
+}
+
+.admin-dashboard .active {
+  background: #2563eb;
+  color: white;
+}
+
+.admin-dashboard .logout-section {
+  margin-top: auto;
+  padding: 20px;
+}
+
+.admin-dashboard .logout-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: #dc2626;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.admin-dashboard .navbar {
+  position: fixed;
+  left: 260px;
+  right: 0;
+  top: 0;
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-dashboard .search-box input {
+  width: 350px;
+  height: 45px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0 15px;
+}
+
+.admin-dashboard .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-dashboard .icon-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.admin-dashboard .admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-dashboard .admin-profile img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.admin-dashboard .content {
+  margin-left: 260px;
+  margin-top: 80px;
+  padding: 25px;
+}
+
+.admin-dashboard .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.admin-dashboard .stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.admin-dashboard .chart-card {
+  margin-top: 20px;
+  background: white;
+  height: 300px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-dashboard .dashboard-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.admin-dashboard .table-card,
+.admin-dashboard .seller-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-dashboard .table-header {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-dashboard th,
+.admin-dashboard td {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+.admin-dashboard thead {
+  background: #fafafa;
+}
+
+.admin-dashboard .seller-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+}

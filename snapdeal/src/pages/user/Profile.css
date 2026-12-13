@@ -1,0 +1,185 @@
+.page-profile,
+.page-profile * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page-profile {
+  font-family: Helvetica, Arial, sans-serif;
+  background: #fff;
+}
+
+.page-profile .container {
+  width: 1280px;
+  margin: 28px auto;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.page-profile .main {
+  display: flex;
+  gap: 28px;
+  margin-top: 50px;
+}
+
+.page-profile .breadcrumb {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 14px;
+}
+
+.page-profile .crumb {
+  color: #444;
+  cursor: pointer;
+}
+
+.page-profile .slash {
+  color: #bdbdbd;
+  margin: 0 10px;
+}
+
+.page-profile .currentPage {
+  color: #8c8c8c;
+}
+
+/* LEFT */
+
+.page-profile .sidebar {
+  width: 285px;
+}
+
+.page-profile .sidebar h2 {
+  font-size: 20px;
+  color: #e40046;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.page-profile .userSection {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.page-profile .userIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #666;
+  flex-shrink: 0;
+}
+
+.page-profile .userName {
+  font-size: 14px;
+  color: #555;
+  font-weight: 600;
+}
+
+.page-profile .userEmail {
+  font-size: 13px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.page-profile .deviceBox {
+  margin-top: 20px;
+  background: #f3f8fd;
+  border: 1px solid #dceaf6;
+  padding: 18px;
+  font-size: 13px;
+  line-height: 21px;
+  color: #666;
+}
+
+.page-profile .deviceBox span {
+  color: #1b87e6;
+  font-weight: 600;
+}
+
+.page-profile .sidebar hr {
+  border: none;
+  border-top: 1px solid #e6e6e6;
+  margin: 24px 0;
+}
+
+/* MENU */
+
+.page-profile .menuHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.page-profile .menuIcon {
+  width: 26px;
+  height: 26px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* SVG yaha add karna */
+
+.page-profile .menuHeading span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+.page-profile .menuBlock a {
+  display: block;
+  text-decoration: none;
+  color: #4f4f4f;
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: 38px;
+  margin-bottom: 14px;
+}
+
+.page-profile .activeLink {
+  color: #e40046 !important;
+}
+
+/* RIGHT */
+
+.page-profile .content {
+  flex: 1;
+}
+
+.page-profile .section {
+  margin-bottom: 65px;
+}
+
+.page-profile .section h3 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.page-profile .borderLine {
+  width: 100%;
+  height: 1px;
+  background: #dcdcdc;
+  position: relative;
+}
+
+.page-profile .borderLine::before {
+  content: "";
+  width: 120px;
+  height: 4px;
+  background: #d0d0d0;
+  position: absolute;
+  left: 0;
+  top: -1px;
+}
+
+.page-profile .emptyText {
+  text-align: center;
+  margin-top: 55px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #111;
+}
