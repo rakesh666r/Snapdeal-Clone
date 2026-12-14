@@ -8,7 +8,12 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.user-navbar {
+.user-navbar .search img {
+  position: absolute;
+  left: 15px;
+  top: 48px;
+  width: 24px;
+  height: 24px;
 }
 
 .user-navbar .container {

@@ -1,18 +1,12 @@
 import { Link } from "react-router";
 import { toast } from "react-hot-toast";
-import React, { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router";
 import "./Register.css";
 import api from "/src/config/AxiosConfig.js";
 
 const Register = () => {
   const navigate = useNavigate();
-  const [userData, setUserData] = useState({
-    name: "",
-    email: "",
-    password: "",
-    confirmPassword: "",
-  });
   const [userName, setUserName] = useState("");
   console.log(userName, "userName");
   const [userEmail, setUserEmail] = useState("");
@@ -36,14 +30,11 @@ const Register = () => {
         password: userPassword,
         role: userRole,
       });
-      if (response.data.success == true) {
-          console.log("1. Registration successful");
-        toast.success(response.data.message);
-        navigate("/login");
-         console.log("2. Navigate executed");
-      }
+
+      toast.success(response.data.message);
+      navigate("/login");
     } catch (error) {
-      toast.error(error.response.data.message);
+      toast.error(error.response?.data?.message || "Something went wrong");
       console.log(error, "error");
     }
   }
@@ -70,7 +61,7 @@ const Register = () => {
             </option>
             <option value="user">User</option>
             <option value="seller">Seller</option>
-            <option value="Admin">Admin</option>
+            <option value="admin">Admin</option>
           </select>{" "}
           <input
             type="email"

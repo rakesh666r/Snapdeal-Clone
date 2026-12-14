@@ -6,6 +6,9 @@ import imgArticleShortcut24Dp2B2B2BFill0Wght400Gra from "../../assets/icons/ui/a
 import imgHelp24Dp2B2B2BFill0Wght400Grad0Opsz24 from "../../assets/icons/ui/help_24dp_2B2B2B_FILL0_wght400_GRAD0_opsz24.svg";
 import imgRemoveShoppingCart24Dp666666Fill0Wght400 from "../../assets/icons/ui/remove_shopping_cart_24dp_666666_FILL0_wght400_GRAD0_opsz24.svg";
 import imgSnapdealNewOfficialLogo from "../../assets/logo/Snapdeal_new_official_logo.png";
+import searchIcon from "../../assets/icons/ui/search_24dp_666666_FILL0_wght400_GRAD0_opsz24.svg";
+
+
 
 const Navbar = () => {
   return (
@@ -62,7 +65,7 @@ const Navbar = () => {
             </Link>
           </div>
           <div className="search">
-            <span className="material-symbols-outlined"></span>{" "}
+            <img src={searchIcon} alt="" />
             <input type="text" placeholder={"Search for Brands & Products"} />
           </div>
           <div className="btRight">
