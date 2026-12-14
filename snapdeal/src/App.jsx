@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from "react-router";
-
+import {Toaster} from "react-hot-toast"
 import UserLayout from "./layouts/UserLayout.jsx";
 
 // User pages
@@ -27,45 +27,48 @@ import AdminDashboard from "./pages/admin/Dashboard.jsx";
 
 function App() {
   return (
-    <Routes>
-      {/* Shopping pages: Navbar + page + Footer */}
-      <Route element={<UserLayout />}>
-        <Route path="/" element={<Home />} />
-        <Route path="/cart" element={<Cart />} />
-        <Route path="/payment" element={<Payment />} />
-        <Route path="/profile" element={<Profile />} />
-        <Route path="/order-confirmation" element={<OrderConfirmation />} />
-        <Route path="/product" element={<SingleProduct />} />
-      </Route>
+    <>
+      <Toaster position="top-center" />
+      <Routes>
+        {/* Shopping pages: Navbar + page + Footer */}
+        <Route element={<UserLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/payment" element={<Payment />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/order-confirmation" element={<OrderConfirmation />} />
+          <Route path="/product" element={<SingleProduct />} />
+        </Route>
 
-      {/* Full-screen pages */}
-      <Route path="/register" element={<Register />} />
-      <Route path="/login" element={<Login />} />
+        {/* Full-screen pages */}
+        <Route path="/register" element={<Register />} />
+        <Route path="/login" element={<Login />} />
 
-      {/* Seller */}
-      <Route
-        path="/seller"
-        element={<Navigate to="/seller/dashboard" replace />}
-      />
-      <Route path="/seller/dashboard" element={<SellerDashboard />} />
-      <Route path="/seller/orders" element={<SellerOrders />} />
-      <Route path="/seller/products" element={<SellerAllProducts />} />
-      <Route
-        path="/seller/products/details"
-        element={<SellerProductDetails />}
-      />
-      <Route path="/seller/products/add" element={<SellerAddProduct />} />
-      <Route path="/seller/payments" element={<SellerPayment />} />
-      <Route path="/seller/payments-2" element={<SellerPayment2 />} />
-      <Route path="/seller/profile" element={<SellerProfile />} />
+        {/* Seller */}
+        <Route
+          path="/seller"
+          element={<Navigate to="/seller/dashboard" replace />}
+        />
+        <Route path="/seller/dashboard" element={<SellerDashboard />} />
+        <Route path="/seller/orders" element={<SellerOrders />} />
+        <Route path="/seller/products" element={<SellerAllProducts />} />
+        <Route
+          path="/seller/products/details"
+          element={<SellerProductDetails />}
+        />
+        <Route path="/seller/products/add" element={<SellerAddProduct />} />
+        <Route path="/seller/payments" element={<SellerPayment />} />
+        <Route path="/seller/payments-2" element={<SellerPayment2 />} />
+        <Route path="/seller/profile" element={<SellerProfile />} />
 
-      {/* Admin */}
-      <Route
-        path="/admin"
-        element={<Navigate to="/admin/dashboard" replace />}
-      />
-      <Route path="/admin/dashboard" element={<AdminDashboard />} />
-    </Routes>
+        {/* Admin */}
+        <Route
+          path="/admin"
+          element={<Navigate to="/admin/dashboard" replace />}
+        />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
+      </Routes>
+    </>
   );
 }
 
