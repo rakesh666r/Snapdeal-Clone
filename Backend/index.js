@@ -6,16 +6,17 @@ import morgan from "morgan";
 import MainRouter from "./routes/index.js";
 
 const app = express();
+const corsConfig = { origin: "http://localhost:5173", credentials: true };
 dotenv.config();
 app.use(express.json());
-app.use(cors());
+app.use(cors(corsConfig));
 app.use(morgan());
 
 app.get("/", (req, res) => {
   res.send("hello from backend");
 });
 
-app.use("/api", MainRouter)
+app.use("/api", MainRouter);
 
 mongoose.connect(process.env.MONGODBURL).then(() => {
   console.log("Database Connected");

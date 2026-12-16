@@ -1,5 +1,6 @@
 import UserSchema from "../models/user_schema.js";
 import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
 
 export const registerController = async (req, res) => {
   try {
@@ -48,12 +49,16 @@ export const loginController = async (req, res) => {
         .status(404)
         .json({ success: false, message: "Invalid Email or Password" });
     }
-const isPasswordCorrect = await bcrypt.compare(password, user.password);
+    const isPasswordCorrect = await bcrypt.compare(password, user.password);
     if (!isPasswordCorrect) {
       return res
         .status(401)
         .json({ success: false, message: "Incorrect password" });
     }
+
+    const token = jwt.sign({ email: user.email }, process.env.JWT_SECRET);
+
+    res.cookie("authToken", token);
 
     return res.status(200).json({ success: true, message: "Login successful" });
   } catch (error) {

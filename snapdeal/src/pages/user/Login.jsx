@@ -1,12 +1,15 @@
 import { Link, useNavigate } from "react-router";
 import { useState } from "react";
 import { toast } from "react-hot-toast";
+import { useDispatch } from "react-redux";
 import "./Login.css";
 import api from "/src/config/AxiosConfig.js";
 import imgSnapdealLogoWine from "../../assets/logo/Snapdeal-Logo.wine.svg";
+import { login } from "../../../redux/authSlice";
 
 const Login = () => {
   const navigate = useNavigate();
+  const dispatch = useDispatch();
   const [loginData, setLoginData] = useState({ email: "", password: "" });
   console.log(loginData);
 
@@ -17,7 +20,8 @@ const Login = () => {
   const handleSubmit = async (event) => {
     event.preventDefault();
     try {
-      const response = await api.post("/auth/login",  loginData );
+      const response = await api.post("/auth/login", loginData);
+      dispatch(login);
       toast.success(response.data.message);
       navigate("/");
     } catch (error) {
