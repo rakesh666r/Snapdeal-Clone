@@ -1,6 +1,10 @@
+import { useEffect } from "react";
 import { Routes, Route, Navigate } from "react-router";
-import {Toaster} from "react-hot-toast"
+import { Toaster } from "react-hot-toast";
+import { login } from "../redux/authSlice.js";
+import { useDispatch } from "react-redux";
 import UserLayout from "./layouts/UserLayout.jsx";
+import api from "./config/AxiosConfig.js";
 
 // User pages
 import Home from "./pages/user/Home.jsx";
@@ -26,6 +30,21 @@ import SellerProfile from "./pages/seller/Profile.jsx";
 import AdminDashboard from "./pages/admin/Dashboard.jsx";
 
 function App() {
+  const dispatch = useDispatch();
+  const getCurrentUser = async () => {
+    try {
+      const response = await api.get("/auth/get-current-user");
+      if (response.data.success) {
+        dispatch(login(response.data.user));
+      }
+    } catch (error) {
+      console.log(error);
+    }
+  };
+
+  useEffect(() => {
+    getCurrentUser();
+  }, []);
   return (
     <>
       <Toaster position="top-center" />

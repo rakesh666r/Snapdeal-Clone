@@ -66,3 +66,16 @@ export const loginController = async (req, res) => {
     return res.status(500).json({ success: false, message: "Server error" });
   }
 };
+
+export const getCurrentUser = async (req, res) => {
+  try {
+    console.log(req.user);
+    return res.status(200).json({
+      sucess: true,
+      user: { name: req.user.name, email: req.user.email },
+    });
+  } catch (error) {
+    console.log(error);
+    return res.status(500).json({ success: false, message: "Server error" });
+  }
+};

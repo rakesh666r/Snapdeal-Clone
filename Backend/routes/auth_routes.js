@@ -1,11 +1,15 @@
 import { Router } from "express";
-import { loginController, registerController } from "../controllers/autth_controller.js";
+import { tokenDecoder } from "../middlewares/auth_middleware.js";
+import {
+  loginController,
+  registerController,
+  getCurrentUser,
+} from "../controllers/autth_controller.js";
 
 const AuthRouter = Router();
 
-AuthRouter.post("/register",registerController)
-AuthRouter.post("/login",loginController)
-
-
+AuthRouter.post("/register", registerController);
+AuthRouter.post("/login", loginController);
+AuthRouter.get("/get-current-user", tokenDecoder, getCurrentUser);
 
 export default AuthRouter;
