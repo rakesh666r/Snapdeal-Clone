@@ -56,9 +56,16 @@ export const loginController = async (req, res) => {
         .json({ success: false, message: "Incorrect password" });
     }
 
-    const token = jwt.sign({ email: user.email }, process.env.JWT_SECRET);
+    const token = jwt.sign({ email: user.email }, process.env.JWT_SECRET, {
+      expiresIn: "7d",
+    });
 
-    res.cookie("authToken", token);
+    res.cookie("authToken", token, {
+      httpOnly: true,
+      sameSite: "lax",
+      secure: false,
+      maxAge: 7 * 24 * 60 * 60 * 1000,
+    });
 
     return res.status(200).json({ success: true, message: "Login successful" });
   } catch (error) {
@@ -67,12 +74,28 @@ export const loginController = async (req, res) => {
   }
 };
 
+export const logoutController = (req, res) => {
+  res.clearCookie("authToken", {
+    httpOnly: true,
+    sameSite: "lax",
+    secure: false,
+  });
+  return res.status(200).json({ success: true, message: "Logged out" });
+};
+
 export const getCurrentUser = async (req, res) => {
   try {
-    console.log(req.user);
+    const user = req.userData;
+
     return res.status(200).json({
-      sucess: true,
-      user: { name: req.user.name, email: req.user.email },
+      success: true,
+      user: {
+        id: user._id,
+        name: user.name,
+        email: user.email,
+        role: user.role,
+        profilePic: user.profilePic,
+      },
     });
   } catch (error) {
     console.log(error);
