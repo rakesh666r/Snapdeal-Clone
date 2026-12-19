@@ -81,10 +81,6 @@ function App() {
         <Route path="/seller/profile" element={<SellerProfile />} />
 
         {/* Admin */}
-        <Route
-          path="/admin"
-          element={<Navigate to="/admin/dashboard" replace />}
-        />
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
       </Routes>
     </>
