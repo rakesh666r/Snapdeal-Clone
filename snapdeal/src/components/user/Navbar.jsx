@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router";
+import { Link } from "react-router";
 import { useState, useRef, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { FiUser, FiShoppingBag, FiLogOut } from "react-icons/fi";
@@ -16,7 +16,6 @@ import searchIcon from "../../assets/icons/ui/search_24dp_666666_FILL0_wght400_G
 const Navbar = () => {
   const user = useSelector((state) => state.auth.user);
   const dispatch = useDispatch();
-  const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef(null);
 
@@ -37,7 +36,6 @@ const Navbar = () => {
     } finally {
       dispatch(logout());
       setMenuOpen(false);
-      navigate("/login");
     }
   };
 

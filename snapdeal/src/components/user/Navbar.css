@@ -69,20 +69,31 @@
 
 :where(.user-navbar) .btRight {
   display: flex;
+  align-items: center;
+  flex-shrink: 0; 
+  margin-left: 16px; /* gap between the search box and Login */
   margin-right: 40px;
   margin-top: 30px;
-  gap: 32px;
+  gap: 50px; /* gap between Login, MyCart and Download App */
   text-align: center;
   color: rgb(102, 102, 102);
 }
 
+/* Download App: natural size, always on one line */
+:where(.user-navbar) .btRight > button {
+  width: auto;
+  white-space: nowrap;
+}
+
 :where(.user-navbar) .search {
   position: relative;
+  flex: 0 1 600px; /* 600px wide, but shrinks a little on small windows */
+  min-width: 180px;
 }
 
 :where(.user-navbar) .search input {
   height: 60px;
-  width: 600px;
+  width: 100%;
   margin-top: 30px;
   border-radius: 8px;
   border: 0.5px solid var(--neutrals-grey-500666666, #666);
@@ -154,7 +165,7 @@
   color: #fff;
   font-size: 14px;
   text-align: left;
-  /* zoom: 0.85;   <- remove the comment and change this number to make the whole panel bigger or smaller */
+   zoom: 0.95;
 }
 
 /* Your Account / Your Orders / Logout rows */
@@ -228,3 +239,24 @@
   color: #fff;
 }
 
+/* LOGOUT button (shown after login) */
+.user-navbar .accountDropdown .ddLogout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 198px;
+  height: 35.5px;
+  margin: 8px 11px 0;
+  padding: 0;
+  background: #444;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+}
+
+.user-navbar .accountDropdown .ddLogout:hover {
+  opacity: 1;
+}
